@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Misty Blue Shop</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1 class="main-title">Misty Blue Shop</h1>
+      <p>Electronics & Gadgets</p>
+      <div class="cart-icon">🛒 <span id="cart-count">0</span></div>
+    </header>
+
+    <main>
+      <aside class="sidebar">
+        <h3>Categories</h3>
+        <ul id="categories"></ul>
+      </aside>
+
+      <section id="products" class="grid"></section>
+    </main>
+
+    <!-- Modal -->
+    <div class="modal hidden">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <img id="modalImg" src="" alt="" />
+        <h2 id="modalName"></h2>
+        <p id="modalPrice"></p>
+        <p id="modalDesc"></p>
+        <button id="modalAddCart">Add to Cart</button>
+      </div>
+    </div>
+
+    <!-- Cart -->
+    <div class="cart-modal hidden">
+      <div class="cart-content">
+        <span class="cart-close">&times;</span>
+        <h2>Your Cart</h2>
+        <ul id="cart-items"></ul>
+        <p>Total: $<span id="cart-total">0</span></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

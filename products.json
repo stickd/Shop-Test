@@ -1,0 +1,91 @@
+[
+  {
+    "name": "Gaming Laptop",
+    "category": "Laptops",
+    "img": "images/1.jpeg",
+    "price": 1299,
+    "rating": "4.5/5",
+    "description": "High performance gaming laptop with RTX graphics."
+  },
+  {
+    "name": "Smartphone X",
+    "category": "Phones",
+    "img": "images/2.jpeg",
+    "price": 799,
+    "rating": "4.3/5",
+    "description": "Latest smartphone with AMOLED display and fast charging."
+  },
+  {
+    "name": "Wireless Headphones",
+    "category": "Headphones",
+    "img": "images/3.jpeg",
+    "price": 199,
+    "rating": "4.6/5",
+    "description": "Noise-cancelling over-ear wireless headphones."
+  },
+  {
+    "name": "USB-C Hub",
+    "category": "Accessories",
+    "img": "images/4.jpeg",
+    "price": 49,
+    "rating": "4.2/5",
+    "description": "Multiport USB-C hub for all your devices."
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "category": "Accessories",
+    "img": "images/5.jpeg",
+    "price": 129,
+    "rating": "4.7/5",
+    "description": "RGB mechanical keyboard for gaming and productivity."
+  },
+
+  {
+    "name": "4K Monitor",
+    "category": "Monitors",
+    "img": "images/6.jpeg",
+    "price": 399,
+    "rating": "4.4/5",
+    "description": "Ultra HD 4K monitor with vibrant colors and fast response time."
+  },
+  {
+    "name": "Gaming Mouse",
+    "category": "Accessories",
+    "img": "images/7.jpeg",
+    "price": 59,
+    "rating": "4.6/5",
+    "description": "Ergonomic gaming mouse with customizable RGB lighting."
+  },
+  {
+    "name": "Smartwatch Pro",
+    "category": "Wearables",
+    "img": "images/8.jpeg",
+    "price": 249,
+    "rating": "4.3/5",
+    "description": "Advanced smartwatch with heart rate and sleep tracking."
+  },
+  {
+    "name": "Bluetooth Speaker",
+    "category": "Audio",
+    "img": "images/9.jpeg",
+    "price": 129,
+    "rating": "4.5/5",
+    "description": "Portable Bluetooth speaker with deep bass and long battery life."
+  },
+  {
+    "name": "External SSD 1TB",
+    "category": "Storage",
+    "img": "images/10.jpeg",
+    "price": 179,
+    "rating": "4.7/5",
+    "description": "High-speed external SSD for fast data transfer and backup."
+  },
+  {
+    "name": "Дашулька ❤️",
+    "category": "Special",
+    "img": "images/11.jpg",
+    "price": "999999999999999999999",
+    "rating": "∞",
+    "description": "Я тебе люблю, Дашка!"
+  }
+]
